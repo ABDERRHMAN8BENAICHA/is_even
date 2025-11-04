@@ -12,3 +12,6 @@ def test_is_even_1_return_Odd():
 
 def test_is_even_2_return_Even():
     assert is_even(2) == "Even"
+
+def test_is_even_3_return_Odd():
+    assert is_even(3) == "Odd"
