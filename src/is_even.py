@@ -1,6 +1,5 @@
 def is_even(number):
-    if number == 0:
+    if number % 2 == 0:
         return "Even"
-    if number == 2 :
-        return "Even"
-    return "Odd"
+    else:
+        return "Odd"
