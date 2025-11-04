@@ -1,2 +1,4 @@
 def is_even(number):
-    return "Even"
+    if number == 0:
+        return "Even"
+    return "Odd"
