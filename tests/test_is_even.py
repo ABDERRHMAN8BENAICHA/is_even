@@ -1,20 +1,18 @@
 from src.is_even import is_even
+import pytest
 
 
-def test_is_even():
-    is_even(0)
-
-def test_is_even_0_return_Even():
-    assert is_even(0) == "Even"
-
-def test_is_even_1_return_Odd():
-    assert is_even(1) == "Odd"
-
-def test_is_even_2_return_Even():
-    assert is_even(2) == "Even"
-
-def test_is_even_3_return_Odd():
-    assert is_even(3) == "Odd"
-
-def test_is_even_4_return_Even():
-    assert is_even(4) == "Even"
+@pytest.mark.parametrize(
+    "number, expected_result",
+    [
+        (0, "Even"),
+        (1, "Odd"),
+        (2, "Even"),
+        (3, "Odd"),
+        (10, "Even"),
+        (-2, "Even"),
+        (-3, "Odd"),
+    ]
+)
+def test_is_even_number_return_expected_result(number, expected_result):
+    assert is_even(number) == expected_result
