@@ -2,4 +2,7 @@ from src.is_even import is_even
 
 
 def test_is_even():
-    is_even()
+    is_even(0)
+
+def test_is_even_0_return_Even():
+    assert is_even(0) == "Even"

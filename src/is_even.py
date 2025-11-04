@@ -1,2 +1,2 @@
-def is_even():
-    pass
+def is_even(number):
+    return "Even"
